@@ -1,0 +1,19 @@
+#include<stdio.h>
+main()
+{
+	int n,x,i,max,min;
+	scanf("%d",&n);
+	scanf("%d",&x);//吧第一个拿出来 
+	    max=x;
+	    min=x;
+	for(i=2;i<=n;i++)
+	{
+		scanf("%d",&x);
+		if(x>max)//第二个和第一个比 
+		    max=x;
+		if(x<min)
+		    min=x;
+	}
+	printf("%d\n",max);
+	printf("%d\n",min);
+} 
