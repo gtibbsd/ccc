@@ -1,0 +1,21 @@
+#include<stdio.h>
+main()
+{
+	int i,s,n,flag,sum=0;
+	scanf("%d",&n);
+	for(i=2;i<n;i++)
+	{
+		flag=1;
+		for(s=2;s<i;s++)
+		{
+			if(i%s==0)
+			{
+				flag=0;
+				break;
+			} 
+		}
+		if(flag==1)
+		    sum++;
+	}
+	printf("%d",sum);
+}
